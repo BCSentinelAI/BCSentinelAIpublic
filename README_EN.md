@@ -3,6 +3,10 @@
 
 ---
 
+**Status (30-Nov-2026): library mode.** Real-time detection is built and validated — a bug that had blocked automatic case registration for a month was found and fixed this same week — but it's paused, not discontinued, pending the budget to run it continuously (the cost of continuous on-chain data doesn't pencil out yet without client revenue). What's available today, independent of that pause: the library of 187 investigated and audited formations — see `CASE_STUDY.md`.
+
+---
+
 **What this document is, and what it isn't.** This is a high-level architecture summary, intended for a **public** GitHub repository, as verifiable proof that the system exists and how it is conceptually built. **It does not include the actual source code, the exact formulas, the weights, or the decision thresholds** — those values are BCSentinel's trade secret (see `GEN-007-Strategic-value-definition.md`) and live only in the private version of this document (`investigate_wallet_v7_FREEZE_DOC.md`) and in the source code, both in the private repository. If this summary and the private document ever contradict each other, the private document is the source of truth — this is only the storefront.
 
 **What BCSentinel is, in one sentence.** An early detection and alert system for crypto entity formation (protocols, DAOs, token launches) from on-chain behavioral patterns, before that formation becomes public. **BCSentinel detects and alerts — it is not investment advice or financial advice, and it does not indicate where or whether to invest.**
