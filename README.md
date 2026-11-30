@@ -3,7 +3,7 @@
 
 ---
 
-**Estado (30-nov-2026): modo biblioteca.** La detección en tiempo real está construida y validada — esta misma semana se corrigió un bug que llevaba un mes impidiendo registrar casos nuevos automáticamente — pero queda en pausa, no descontinuada, hasta tener presupuesto para mantenerla corriendo de forma continua (el coste de datos on-chain en tiempo real no se sostiene todavía sin ingresos de clientes). Lo que sí está disponible hoy, sin ninguna dependencia de esa pausa: la biblioteca de 187 formaciones investigadas y auditadas — ver `CASE_STUDY.md`.
+**Estado (30-nov-2026): modo biblioteca.** La detección en tiempo real está construida y validada — esta misma semana se corrigió un bug que llevaba un mes impidiendo registrar casos nuevos automáticamente — y se ofrece bajo contrato, activada según el requerimiento de cada cliente. Lo que sí está disponible hoy, sin necesidad de contrato: la biblioteca de 187 formaciones investigadas y auditadas — ver `CASE_STUDY.md`.
 
 ---
 

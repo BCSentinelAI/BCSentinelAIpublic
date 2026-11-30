@@ -3,7 +3,7 @@
 
 ---
 
-**Status (30-Nov-2026): library mode.** Real-time detection is built and validated — a bug that had blocked automatic case registration for a month was found and fixed this same week — but it's paused, not discontinued, pending the budget to run it continuously (the cost of continuous on-chain data doesn't pencil out yet without client revenue). What's available today, independent of that pause: the library of 187 investigated and audited formations — see `CASE_STUDY.md`.
+**Status (30-Nov-2026): library mode.** Real-time detection is built and validated — a bug that had blocked automatic case registration for a month was found and fixed this same week — and is offered under contract, activated per client requirement. What's available today, with no contract required: the library of 187 investigated and audited formations — see `CASE_STUDY.md`.
 
 ---
 
