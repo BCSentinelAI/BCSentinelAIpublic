@@ -3,7 +3,7 @@
 
 ---
 
-**Estado (30-nov-2026): modo biblioteca.** La detección en tiempo real está construida y validada — esta misma semana se corrigió un bug que llevaba un mes impidiendo registrar casos nuevos automáticamente — y se ofrece bajo contrato, activada según el requerimiento de cada cliente. Lo que sí está disponible hoy, sin necesidad de contrato: la biblioteca de 187 formaciones investigadas y auditadas — ver `CASE_STUDY.md`.
+**Estado (30-nov-2026): modo biblioteca.** La detección en tiempo real está construida y validada — esta misma semana se corrigió un bug que llevaba un mes impidiendo registrar casos nuevos automáticamente — y se ofrece bajo contrato, activada según el requerimiento de cada cliente. Lo que sí está disponible hoy, sin necesidad de contrato: la biblioteca de 187 direcciones auditadas (185 casos reales) — ver `CASE_STUDY.md`.
 
 ---
 
@@ -11,7 +11,7 @@
 
 **Qué es BCSentinel, en una frase.** Un sistema de detección y alerta temprana de formación de entidades cripto (protocolos, DAOs, lanzamientos de token) a partir de patrones de comportamiento on-chain, antes de que esa formación sea pública. **BCSentinel detecta y alerta — no es una recomendación de inversión ni asesoramiento financiero, no indica dónde invertir ni si se debe invertir.**
 
-**Caso de estudio técnico →** [CASE_STUDY.md](CASE_STUDY.md): el ciclo completo en cinco etapas, las decisiones de diseño, los retos resueltos y los resultados agregados sobre 187 casos históricos auditados.
+**Caso de estudio técnico →** [CASE_STUDY.md](CASE_STUDY.md): el ciclo completo en cinco etapas, las decisiones de diseño, los retos resueltos y los resultados agregados sobre 187 direcciones auditadas (185 casos reales).
 
 ---
 

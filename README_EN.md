@@ -3,7 +3,7 @@
 
 ---
 
-**Status (30-Nov-2026): library mode.** Real-time detection is built and validated — a bug that had blocked automatic case registration for a month was found and fixed this same week — and is offered under contract, activated per client requirement. What's available today, with no contract required: the library of 187 investigated and audited formations — see `CASE_STUDY.md`.
+**Status (30-Nov-2026): library mode.** Real-time detection is built and validated — a bug that had blocked automatic case registration for a month was found and fixed this same week — and is offered under contract, activated per client requirement. What's available today, with no contract required: the library of 187 audited addresses (185 real cases) — see `CASE_STUDY.md`.
 
 ---
 
@@ -11,7 +11,7 @@
 
 **What BCSentinel is, in one sentence.** An early detection and alert system for crypto entity formation (protocols, DAOs, token launches) from on-chain behavioral patterns, before that formation becomes public. **BCSentinel detects and alerts — it is not investment advice or financial advice, and it does not indicate where or whether to invest.**
 
-**Technical case study →** [CASE_STUDY.md](CASE_STUDY.md): the full five-stage cycle, the design decisions, the challenges solved, and aggregate results across 187 audited historical cases.
+**Technical case study →** [CASE_STUDY.md](CASE_STUDY.md): the full five-stage cycle, the design decisions, the challenges solved, and aggregate results across 187 audited addresses (185 real cases).
 
 **Historical validation →** [HISTORICAL_VALIDATION.md](HISTORICAL_VALIDATION.md): retrospective-detection cases with full lead-time math (Rarible, Synthetix, Keep3r Network), plus a case correctly flagged as "not a formation" (The Graph) — every date independently checkable on Blockscout or Etherscan.
 
